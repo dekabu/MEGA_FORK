@@ -17,6 +17,10 @@ fun funD(){
     println("Da-da-da")
 }
 
+fun funMessage() {
+    println("Any Message")
+}
+
 
 fun main() {
     funA()
